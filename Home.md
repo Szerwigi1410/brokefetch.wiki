@@ -14,4 +14,6 @@
 - BLACK=`"\033[30m"`
 - GRAY=`"\033[90m"`
 
+Brokefetch uses the ANSI color codes
+
 In the future you will see more info about brokefetch!
