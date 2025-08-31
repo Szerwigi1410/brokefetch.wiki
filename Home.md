@@ -17,4 +17,6 @@
 Brokefetch uses the ANSI color codes
 > [Instalation guides](https://github.com/Szerwigi1410/brokefetch/wiki/Instalation)
 
+> [Issues](https://github.com/Szerwigi1410/brokefetch/issues)
+
 In the future you will see more info about brokefetch!
