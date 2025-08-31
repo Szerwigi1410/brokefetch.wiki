@@ -15,6 +15,6 @@
 - GRAY=`"\033[90m"`
 
 Brokefetch uses the ANSI color codes
-\n[Instalation guides](https://github.com/Szerwigi1410/brokefetch/wiki/Instalation)
+> [Instalation guides](https://github.com/Szerwigi1410/brokefetch/wiki/Instalation)
 
 In the future you will see more info about brokefetch!
