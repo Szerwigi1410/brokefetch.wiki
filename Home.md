@@ -14,6 +14,8 @@
 - BLACK=`"\033[30m"`
 - GRAY=`"\033[90m"`
 
+(This is just a fun fact, inside the config you can just type "RED" or anything u want)
+
 Brokefetch uses the ANSI color codes
 > [Instalation guides](https://github.com/Szerwigi1410/brokefetch/wiki/Instalation)
 
