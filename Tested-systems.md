@@ -11,7 +11,7 @@ By me (szerwigi1410)
 - MacOS 10.5.8 (PowerPC)
 - MacOS 10.6.8
 - macOS 11 (intel)
-- macOS 15 (apple M)
+- macOS 15 (apple silicon)
 ***
 ## Linux
 - Arch linux + Gnome
