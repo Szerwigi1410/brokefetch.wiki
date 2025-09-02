@@ -1,0 +1,30 @@
+# List of systems that brokefetch was tested on
+By me (szerwigi1410)
+
+***
+## Windows
+- Windows 10
+- Windows 11
+***
+## macOS
+- MacOS 10.5.9 (Sorbet leopard) (PowerPC)
+- MacOS 10.5.8 (PowerPC)
+- MacOS 10.6.8
+- macOS 11 (intel)
+- macOS 15 (apple M)
+***
+## Linux
+- Arch linux + Gnome
+- Arch linux + Hyprland
+- Arch linux + KDE
+- Debian 12 + i3 (32 bit)
+- Debian 12 + XFCE4 (32 bit)
+- Debian 13 + LXqt(VM)
+- Debian 13 + LXDE(VM)
+- Debian 13 + Mate(VM)
+***
+# Tested Hardware
+- Thinkpad T490 (Windows 10 and Arch + Gnome/Hyprland)
+- PowerBook G4 (MacOS 10.5.9 and MacOS 10.5.8)
+- Black 2006 macbook (MacOS 10.6.8 and Debian 12 32bit XFCE/i3)
+- My gaming PC (Windows 10, Arch KDE and debian 13 VM)
