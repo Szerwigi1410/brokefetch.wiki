@@ -10,7 +10,7 @@ By me (szerwigi1410)
 - MacOS 10.5.9 (Sorbet leopard) (PowerPC)
 - MacOS 10.5.8 (PowerPC)
 - MacOS 10.6.8
-- macOS 11 (intel)
+- macOS 11.7.10 (intel)
 - macOS 15 (apple silicon)
 ***
 ## Linux
@@ -28,3 +28,5 @@ By me (szerwigi1410)
 - PowerBook G4 (MacOS 10.5.9 and MacOS 10.5.8)
 - Black 2006 macbook (MacOS 10.6.8 and Debian 12 32bit XFCE/i3)
 - My gaming PC (Windows 10, Arch KDE and debian 13 VM)
+- MacBook Pro 13-inch late 2013 (macOS 11.7.10)
+- Mac mini M1
