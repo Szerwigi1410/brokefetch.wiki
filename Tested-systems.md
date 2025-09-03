@@ -3,8 +3,8 @@ By me (szerwigi1410)
 
 ***
 ## Windows
-- Windows 10
-- Windows 11
+- Windows 10 (via gitbash)
+- Windows 11 (via gitbash)
 ***
 ## macOS
 - MacOS 10.5.9 (Sorbet leopard) (PowerPC)
