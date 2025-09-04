@@ -26,6 +26,7 @@ By me (szerwigi1410)
 - Debian 13 + LXqt(VM)
 - Debian 13 + LXDE(VM)
 - Debian 13 + Mate(VM)
+- Linux Mint + XFCE
 ***
 # Tested Hardware
 - Thinkpad T490 (Windows 10 and Arch + Gnome/Hyprland)
