@@ -28,11 +28,14 @@ By me (szerwigi1410)
 - Debian 13 + Mate(VM)
 - Linux Mint + XFCE
 ***
+## BSD's
+- FreeBSD + XFCE(VM)
+***
 # Tested Hardware
 - Thinkpad T490 (Windows 10 and Arch + Gnome/Hyprland)
 - PowerBook G4 (MacOS 10.5.9 and MacOS 10.5.8)
 - Black 2006 macbook (MacOS 10.6.8 and Debian 12 32bit XFCE/i3)
-- My gaming PC (Windows 10, Arch KDE and debian 13 VM)
+- My gaming PC (Windows 10, Arch KDE, FreeBSD VM and debian 13 VM)
 - MacBook Pro 13-inch late 2013 (macOS 11.7.10)
 - Mac mini M1 (macOS 15)
 - Motorola EDGE 30 (android 14)
