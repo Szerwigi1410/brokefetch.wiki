@@ -14,6 +14,7 @@ By me (szerwigi1410)
 - MacOS 10.5.8 (PowerPC)
 - MacOS 10.6.8
 - macOS 11.7.10 (intel)
+- macOS 12 (intel)
 - macOS 15 (apple silicon)
 ***
 ## Linux
@@ -37,6 +38,7 @@ By me (szerwigi1410)
 - Black 2006 macbook (MacOS 10.6.8 and Debian 12 32bit XFCE/i3)
 - My gaming PC (Windows 10, Arch KDE, FreeBSD VM and debian 13 VM)
 - MacBook Pro 13-inch late 2013 (macOS 11.7.10)
+- Mac mini late 2014 (macOS 12)
 - Mac mini M1 (macOS 15)
 - Motorola EDGE 30 (android 14)
 - iPhone 12 Pro (Alpine linux via iSH)
