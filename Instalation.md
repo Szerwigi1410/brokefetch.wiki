@@ -35,6 +35,14 @@ brew tap T1mohtml/brokefetch
 brew install brokefetch
 ```
 
+### pacman
+
+install aserdev's repo
+
+```bash
+bash <(curl -fsSL https://raw.githubusercontent.com/aserdevyt/aserdev-repo/refs/heads/main/install.sh)
+```
+
 ### Nix Flake
 ```flake.nix```
 ```
