@@ -20,6 +20,7 @@
 * **DUAL_QHD** - 5120x1440
 * **5K** - 5120x2880
 * **UHD_8K, 8K** - 7680x4320
+* **CURRENT** - your current resolution
 * Or whatever you type
 
 # Supported screen types:
