@@ -32,9 +32,10 @@ By me (szerwigi1410)
 ***
 ## BSD's
 - FreeBSD + XFCE(VM)
+- FreeBSD + XFCE (my thinkpad)
 ***
 # Tested Hardware
-- Thinkpad T490 (Windows 10 and Arch + Gnome/Hyprland)
+- Thinkpad T490 (~Windows 10 and~ Arch + Gnome/Hyprland and FreeBSD + XFCE)
 - PowerBook G4 (MacOS 10.5.9 and MacOS 10.5.8)
 - Black 2006 macbook (MacOS 10.6.8 and Debian 12 32bit XFCE/i3)
 - My gaming PC (Windows 10, Arch KDE, FreeBSD VM, Manjaro VM and debian 13 VM)
